@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+# Database files
+*.db
+*.db-journal
+
+# Local database inspection script
+view_db.py
+venv/
